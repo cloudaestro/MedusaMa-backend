@@ -1,0 +1,7 @@
+.git
+.turbo
+node_modules
+apps/*/node_modules
+apps/backend/.medusa
+*.log
+.DS_Store
